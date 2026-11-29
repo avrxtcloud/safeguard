@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-28T11:56:16.541585+00:00",
+  "generated_utc": "2026-11-29T12:06:47.100343+00:00",
   "sources": [
     {
       "id": "normal",
@@ -10,8 +10,8 @@
         "family"
       ],
       "minimum": 50000,
-      "domains": 183034,
-      "sha256": "ad39da419d7adf216994b4bda0312b1a26e95d93c46a563276e03a29af8af986",
+      "domains": 179948,
+      "sha256": "aafe0a1adf6cb7f3bf3b4c981756218ea3196bae53c3cbbdcd9de9f806c47f5f",
       "rejected_rules": 0
     },
     {
@@ -23,8 +23,8 @@
         "family"
       ],
       "minimum": 10000,
-      "domains": 171420,
-      "sha256": "a9f5a0f7ac3758ee0cd1b01b92626fb400592b6dc50404062202879d8330483a",
+      "domains": 172181,
+      "sha256": "d871295d536b5fb8b3cad67dcce2d89fd6bc2417c8170c77f3008955a229682d",
       "rejected_rules": 0
     },
     {
@@ -35,27 +35,27 @@
         "family"
       ],
       "minimum": 1000,
-      "domains": 99934,
-      "sha256": "17ee7b41ee9c681193ab71b4a3fae3e54f00328009f2fb895e0bf247f176153c",
+      "domains": 102269,
+      "sha256": "5b2083862c7fee954a1b351e67ee7e083cea45b6496b246d0862d95fc7794323",
       "rejected_rules": 0
     }
   ],
   "profiles": {
     "standard": {
-      "domains": 308857,
+      "domains": 306403,
       "suppressed_by_allowlist": []
     },
     "family": {
-      "domains": 408537,
+      "domains": 408373,
       "suppressed_by_allowlist": []
     }
   },
   "outputs": {
-    "blocklists/standard.txt": "3bac880daf51f6a3f5fba871afb0a6238d91be0a44858df8d0034c4e8b602ed8",
-    "blocklists/standard-domains.txt": "b8651f739b325cca6c46c785c990343e24d2c4cec8cd192d0a046f6544ceba1d",
-    "blocklists/standard-hosts.txt": "5af00b6c84e2e0f961ddd5bd26ef1e743c0d8072881da7d6c5466aad25dcc749",
-    "blocklists/family.txt": "e9444556dbf0189fb4e8ff06bf5ff0b95191051f362af5b5e444b795c945ab86",
-    "blocklists/family-domains.txt": "30eaf15c8449d0ec9b9da27b01a000fd9280d2931771392d6f4c253df60fbaf5",
-    "blocklists/family-hosts.txt": "bb1f723fcdcfeacfad35f166afb366c623d66cb888b4ff25f231e758359df620"
+    "blocklists/standard.txt": "b501d27ceacc9202e472150f3c6faa441f0f156a43ef852d50671bcbfb3d2cdb",
+    "blocklists/standard-domains.txt": "bd9adbb5fa2bf027c64cd935abbab36ca38e2bfeabbc746625e4f038c4639038",
+    "blocklists/standard-hosts.txt": "416d04910fc5b7365bcbf250024a2bfdd296173c67f064c6659a9b97cb1beb88",
+    "blocklists/family.txt": "203120932362223357c69aecbf145082c6dfa2d055e58baa380103ab7df3b326",
+    "blocklists/family-domains.txt": "0a11467a5e2df4813179d62a1dd806efa9f177b49939e1e97d2aa5f4c4c6fd6d",
+    "blocklists/family-hosts.txt": "d5f6e8af740d42dbcf6190eb9319f0f0faf93d0ae6d960891ffd189aea37ea31"
   }
 }
